@@ -1,0 +1,10 @@
+digraph Workflow {
+graph [rankdir=LR, bgcolor="#102031", pad="0.25", nodesep="0.3", ranksep="0.37"];
+node [shape=box, style="rounded,filled", fillcolor="#213950", color="#6489a7", fontcolor="#edf7ff", fontname="Helvetica", fontsize=15, margin="0.2,0.15"];
+edge [color="#72e8c2", penwidth=2, arrowsize=0.7];
+n0 [label="CSV sample stream"];
+n1 [label="Validate each row"];
+n2 [label="Group by episode and joint"];
+n3 [label="JSON reports"];
+n0 -> n1 -> n2 -> n3;
+}

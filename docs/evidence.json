@@ -1,0 +1,42 @@
+{
+  "name": "Robotics Rollout Analyzer",
+  "summary": "A Rust CLI that compares get-up experiment logs and reports episode success, time to stand, and joint torque saturation.",
+  "repository": "https://github.com/ping58972/rust-rollout-analyzer",
+  "skills": [
+    "Rust",
+    "Clap",
+    "Serde",
+    "CSV",
+    "Robotics Telemetry",
+    "Streaming Aggregation"
+  ],
+  "measured_result": "Across six synthetic episodes, the 50 N·m fixture showed 1/3 successes and four knee saturation events in failed episodes. The 80 N·m fixture showed 3/3 successes.",
+  "test_count": 3,
+  "test_environment": "Rust 1.101.0, macOS 26.7.3, Apple M4",
+  "ai_assisted": true,
+  "entry_point": "cargo run --locked --release -- fixtures/low.csv fixtures/high.csv",
+  "source_evidence": [
+    {
+      "skill": "Typed CLI and I/O",
+      "implementation": "src/main.rs"
+    },
+    {
+      "skill": "Streaming aggregation",
+      "implementation": "src/lib.rs"
+    },
+    {
+      "skill": "Robotics metrics",
+      "implementation": "src/lib.rs"
+    },
+    {
+      "skill": "Validation",
+      "implementation": "src/lib.rs"
+    }
+  ],
+  "assets": [
+    "docs/results.json",
+    "docs/results.png",
+    "docs/architecture.png",
+    "docs/demo.mp4"
+  ]
+}

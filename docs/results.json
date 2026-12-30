@@ -1,0 +1,48 @@
+[
+  {
+    "file": "fixtures/low.csv",
+    "report": {
+      "episodes": 3,
+      "joints": {
+        "hip": {
+          "at_limit": 3,
+          "failed_at_limit": 2,
+          "failed_samples": 6,
+          "samples": 9
+        },
+        "knee": {
+          "at_limit": 6,
+          "failed_at_limit": 4,
+          "failed_samples": 6,
+          "samples": 9
+        }
+      },
+      "mean_seconds_to_stand": 2.0,
+      "success_rate": 0.3333333333333333,
+      "successes": 1
+    }
+  },
+  {
+    "file": "fixtures/high.csv",
+    "report": {
+      "episodes": 3,
+      "joints": {
+        "hip": {
+          "at_limit": 0,
+          "failed_at_limit": 0,
+          "failed_samples": 0,
+          "samples": 9
+        },
+        "knee": {
+          "at_limit": 0,
+          "failed_at_limit": 0,
+          "failed_samples": 0,
+          "samples": 9
+        }
+      },
+      "mean_seconds_to_stand": 1.6666666666666667,
+      "success_rate": 1.0,
+      "successes": 3
+    }
+  }
+]
